@@ -5,16 +5,16 @@ A portable Pi skill for checking visual iterations with fixed before/after obser
 ## Repository layout
 
 ```text
-skill/   Exact installable payload; copy this directory's contents into a skills directory.
-tests/   Repository-only automated tests for the analyzer.
-evals/   Repository-only evaluation guidance and development records.
+skills/visual-work-check/  Exact installable payload; copy this directory into a skills directory.
+tests/                     Repository-only automated tests for the analyzer.
+evals/                     Repository-only evaluation guidance and development records.
 ```
 
 The installable payload contains no machine-specific paths, development reports, tests, or evaluation records.
 
 ## Install
 
-Copy the **contents** of `skill/` into a directory named `visual-work-check` under your Pi skills directory, such as `~/.agents/skills/visual-work-check/` or a project-local `.agents/skills/visual-work-check/`.
+Copy the `skills/visual-work-check/` directory into your Pi skills directory, resulting in `~/.agents/skills/visual-work-check/` or a project-local `.agents/skills/visual-work-check/`.
 
 Reload Pi with `/reload`, then invoke:
 
@@ -36,7 +36,7 @@ uv run scripts/visual_compare.py BEFORE.png AFTER.png \
   --thresholds examples/thresholds.json
 ```
 
-For opaque images with foreground masks, add `--reference-mask` and `--candidate-mask`. For paired RGBA images, `--alpha-threshold` defaults to 127. See `skill/references/analyzer.md` for metric domains, output contracts, and exit codes.
+For opaque images with foreground masks, add `--reference-mask` and `--candidate-mask`. For paired RGBA images, `--alpha-threshold` defaults to 127. See `skills/visual-work-check/references/analyzer.md` for metric domains, output contracts, and exit codes.
 
 ## Tests
 

@@ -15,7 +15,7 @@ For each adapter, record:
 - Passed, failed, and not-run checks, including capture differences and uncomputed metrics.
 - Confirmation that the evaluated source was not modified by observation commands.
 
-Do not place machine-specific paths, local usernames, private artifacts, or one-time development logs in `skill/`.
+Do not place machine-specific paths, local usernames, private artifacts, or one-time development logs in `skills/visual-work-check/`.
 
 ## Adapter matrix
 

@@ -19,7 +19,7 @@ import cv2
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "skill"
+SKILL = ROOT / "skills" / "visual-work-check"
 ANALYZER = SKILL / "scripts" / "visual_compare.py"
 UV = shutil.which("uv") or "uv"
 
